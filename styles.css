@@ -1281,6 +1281,25 @@ button {
   background: var(--accent-soft);
 }
 
+.contact-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.copy-btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.copy-btn-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: #ffffff;
+}
+
 .external-arrow {
   flex-shrink: 0;
   width: 34px;
