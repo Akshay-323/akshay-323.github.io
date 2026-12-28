@@ -10,6 +10,7 @@ Personal portfolio website for **Akshay Pathak**, Quality Assurance Engineer spe
 - Interactive skill category filters
 - PBM domain module cards and QA delivery workflow overview
 - One-click email copy with toast notification
+- Direct resume PDF view & download (`Akshay_Pathak_Resume.pdf`)
 - Print / Save as PDF stylesheet
 
 ## Local Preview
@@ -32,4 +33,4 @@ Then visit `http://localhost:8000`.
 
 ## Privacy Note
 
-For public web safety, the personal phone number and street-level address from the source resume have been omitted from the published site; location is listed as **Noida, India**, with contact via email and LinkedIn.
+The web page displays location as **Noida, India** with contact via email and LinkedIn. The attached `Akshay_Pathak_Resume.pdf` is the original uploaded resume file.
